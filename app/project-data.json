@@ -1,0 +1,52 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Welcome Path",
+      "owner": "Maya Chen",
+      "status": "On Track",
+      "recentActivity": "Published the first-run checklist and updated starter issues.",
+      "priority": "High",
+      "summary": "Make a contributor's first hour clear, welcoming, and productive."
+    },
+    {
+      "name": "Docs Search Refresh",
+      "owner": "Andre Silva",
+      "status": "In Progress",
+      "recentActivity": "Finished search relevance testing with the docs working group.",
+      "priority": "Medium",
+      "summary": "Help contributors find practical answers with better ranking and filters."
+    },
+    {
+      "name": "Community Office Hours",
+      "owner": "Priya Nair",
+      "status": "Planning",
+      "recentActivity": "Collected topic proposals and drafted the January calendar.",
+      "priority": "Low",
+      "summary": "Create a predictable forum for questions, demos, and shared learning."
+    },
+    {
+      "name": "Release Readiness",
+      "owner": "Noah Williams",
+      "status": "At Risk",
+      "recentActivity": "Accessibility review found two launch-blocking issues.",
+      "priority": "High",
+      "summary": "Coordinate the final quality checks for the upcoming team release."
+    },
+    {
+      "name": "Metrics Toolkit",
+      "owner": "Samira Okafor",
+      "status": "Active",
+      "recentActivity": "Added ownership and cycle-time views to the shared dashboard.",
+      "priority": "Medium",
+      "summary": "Give project leads a lightweight, consistent view of team health."
+    },
+    {
+      "name": "API Migration Guide",
+      "owner": "Leo Martinez",
+      "status": "Completed",
+      "recentActivity": "Merged review feedback and announced the new migration guide.",
+      "priority": "Low",
+      "summary": "Move integrations to the latest API without interrupting contributors."
+    }
+  ]
+}
